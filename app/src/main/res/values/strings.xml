@@ -1,0 +1,125 @@
+<resources>
+
+    <string name="app_name">Asset Protection</string>
+    <string name="appName">Asset Protection</string>
+
+
+    <string name="login_title">Asset Protection</string>
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_body">Select what you’d like to protect on your device. The agent will guard these automatically.</string>
+
+
+    <string name="category_personal">Personal Data (Contacts, Messages, Photos, Files)</string>
+    <string name="category_apps">Installed Apps</string>
+    <string name="category_system">System Settings (Wi-Fi, Bluetooth, Location)</string>
+    <string name="protect_all">Protect All Apps &amp; Data</string>
+
+
+    <string name="next">Next</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="start_protection">Start Protection</string>
+    <string name="review_your_choices">Review your choices</string>
+
+
+    <string name="app_selection_title">Select apps to protect</string>
+    <string name="search_apps">Search apps…</string>
+    <string name="app_icon">App icon</string>
+    <string name="save_count">Save (%1$d)</string>
+    <string name="no_threats">No threats yet</string>
+
+
+    <string name="mode_title">Security Mode</string>
+    <string name="mode_strict">Strict Mode – maximum monitoring, possible false alerts.</string>
+    <string name="mode_balanced">Balanced Mode – smart monitoring, minimal disruption.</string>
+    <string name="mode_light">Light Mode – fewer checks, more performance.</string>
+
+
+    <string name="dashboard_title">Dashboard</string>
+    <string name="status_protecting">Protection is active</string>
+    <string name="status_paused">Protection is paused</string>
+    <string name="toggle_protection">Activate/Deactivate Protection</string>
+    <string name="change_assets">Change Protected Assets</string>
+    <string name="view_log">View Threat Log</string>
+    <string name="adjust_mode">Adjust Security Mode</string>
+    <string name="protected_placeholder">Protected: —</string>
+    <string name="protected_status">Personal: %1$s  Apps: %2$s  System: %3$s  Mode: %4$s</string>
+
+
+    <string name="grant_usage_access">Grant Usage Access</string>
+    <string name="usage_access_explain">To monitor protected apps, please grant Usage Access in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="cancel">Cancel</string>
+
+
+    <string name="confirm_disable_title">Turn off protection</string>
+    <string name="confirm_disable_sub">Authenticate to pause the agent</string>
+    <string name="confirm_disable_fallback">This device has no biometric/credential configured. Are you sure you want to turn protection off?</string>
+    <string name="turn_off">Turn off</string>
+    <string name="authenticate_to_continue">Authenticate to continue</string>
+
+
+    <string name="auth_error">Authentication error: %1$s</string>
+    <string name="auth_not_recognised">Not recognised, try again.</string>
+
+    <string name="app_icon_for">%1$s icon</string>
+
+
+
+    <string name="notification_redacted">Open the app to view details</string>
+
+
+    <string name="battery_title">Allow background protection</string>
+    <string name="battery_body">To keep monitoring reliable, allow the app to run without battery optimisation.</string>
+    <string name="threat_log">threat_log</string>
+
+    <string name="searchApps">@string/search_apps</string>
+    <string name="unlock">unlock</string>
+
+
+    <string name="evt_app_installed">App Installed</string>
+    <string name="evt_wifi">Wi-Fi</string>
+    <string name="evt_bluetooth">Bluetooth</string>
+    <string name="evt_location">Location</string>
+    <string name="evt_protected_app">Protected App</string>
+
+    <string name="msg_package">Package: %1$s</string>
+    <string name="msg_opened">Opened: %1$s</string>
+    <string name="msg_contacts_changed">Contacts changed</string>
+    <string name="msg_photos_changed">Photos changed</string>
+    <string name="msg_usage_unavailable">Usage access unavailable</string>
+    <string name="msg_watch_error">watchForeground error: %1$s</string>
+
+    <string name="title_suspicious">Suspicious: %1$s</string>
+    <string name="title_protected_app_activity">Protected app activity</string>
+    <string name="title_personal_activity">Personal data activity</string>
+    <string name="text_burst_personal">Unusual volume of personal data changes</string>
+    <string name="notif_agent_running">Protection active</string>
+
+
+    <string name="welcomeTitle">@string/welcome_title</string>
+    <string name="modeTitle">@string/mode_title</string>
+    <string name="threatLog">@string/threat_log</string>
+
+    <string name="modeStrict">@string/mode_strict</string>
+    <string name="modeBalanced">@string/mode_balanced</string>
+    <string name="modeLight">@string/mode_light</string>
+
+    <string name="statusProtecting">@string/status_protecting</string>
+    <string name="statusPaused">@string/status_paused</string>
+
+    <string name="dashboardTitle">@string/dashboard_title</string>
+
+    <string name="accessibility_desc">Enforce protection on selected apps.</string>
+    <string name="accessibility_summary">Show unlock screen when a protected app opens.</string>
+    <string name="enable_enforcement_title">Enable enforcement</string>
+    <string name="enable_enforcement_body">To actually block protected apps, turn on the Asset Protection accessibility service.</string>
+
+    <string name="protected_app_blocked_generic">This app is protected. Authenticate to continue.</string>
+    <string name="sms_stop_confirmation">sms_stop_confirmation</string>
+    <string name="protected_app_blocked">protected_app_blocked</string>
+    <string name="emergency_stop">Emergency Stop</string>
+    <string name="immediately_stop_all_protection_and_monitoring">Immediately stop all protection and monitoring</string>
+    <string name="stop_protection">STOP PROTECTION</string>
+
+
+</resources>
